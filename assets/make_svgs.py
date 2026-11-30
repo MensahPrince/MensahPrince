@@ -16,9 +16,9 @@ SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, A
 
 THEMES = {
     "dark": dict(bg="#0d1117", text="#e6edf3", muted="#8b949e", faint="#30363d",
-                 layers=["#7ee0c3", "#6cb6ff", "#b392f0", "#f0a35e"]),
+                 layers=["#ecebe6", "#c8c6c0", "#a3a19b", "#7f7d78"]),   # matte white, then deeper shades
     "light": dict(bg="#ffffff", text="#1f2328", muted="#59636e", faint="#d1d9e0",
-                  layers=["#1a7f64", "#0969da", "#8250df", "#bc4c00"]),
+                  layers=["#2e2d2a", "#4f4d49", "#706e69", "#918f8a"]),   # warm greys, lighter with depth
 }
 
 NAME = "Mensah Nana Prince"
