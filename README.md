@@ -1,84 +1,58 @@
-# 👋 Hey, I’m Mensah Nana Prince (CodeMesh)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Mensah Nana Prince: simple on the surface, layered underneath" src="assets/header-light.svg" width="100%">
+</picture>
 
-> Yokoso. Welcome to my repository space.
+<p align="center">
+  <a href="https://codemesh3d.vercel.app"><b>Portfolio</b></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:mensahp5888@gmail.com"><b>Email</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/MensahPrince?tab=repositories"><b>All repositories</b></a>
+</p>
 
----
+I'm a developer who works from the interface down to the metal. I like building systems that
+feel simple to use and hold their depth underneath. Lately that means **Rust** for systems
+work, **Go** for services, and the web and 3D on top.
 
-## 🚀 About Me
+### Cross-section
 
-- 👀 Passionate about **systems development, web apps, and 3D graphics**
-- 🧠 Currently leveling up in **Rust** and low-level systems thinking
-- 💻 I build with: **Django, React, Next.js, PyQt5**
-- 🧩 Languages I speak: **Python • JavaScript • C++ • Go**
-- 🤝 Open to collaboration on projects that challenge and grow my skillset
-- 📫 Reach me: **mensahp5888@gmail.com**
-- 🌐 Portfolio: https://codemesh3d.vercel.app
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/strata-dark.svg">
+  <img alt="My stack as layers. Surface (interfaces): React, Next.js, Django, PyQt5. Services (backends): Go, REST, gRPC, auth. Systems (tools): Rust, CLIs, version control. Core (metal and pixels): Rust, C++, OS, vision, 3D." src="assets/strata-light.svg" width="100%">
+</picture>
 
----
+### Selected work
 
-## 🧠 Current Focus
+| | Project | What it is | Built with |
+|---|---|---|---|
+| 🔍 | [**FileSearch**](https://github.com/MensahPrince/FileSearch) | A grep-like file searcher | Rust |
+| 🧬 | [**GMV**](https://github.com/MensahPrince/GMV) | A minimal version of git | Rust |
+| 🖥️ | [**Velora_OS**](https://github.com/MensahPrince/Velora_OS) | A study implementation of an operating system | Rust |
+| ⚓ | [**Harbor**](https://github.com/MensahPrince/Harbor) | Manage your system's ports in one place | Rust |
+| 📦 | [**fileserver**](https://github.com/MensahPrince/fileserver) | A file server with both REST and gRPC APIs | Go |
+| 🔐 | [**miniauth**](https://github.com/MensahPrince/miniauth) | A small authentication package, under active development | Go |
+| 📐 | [**Unwrap**](https://github.com/MensahPrince/Unwrap) | Image homography: warp a photo onto a new plane | Rust |
 
-- Rust systems programming 🦀  
-- High-performance backend architecture  
-- Interactive 3D / creative coding projects  
-- Scalable web applications  
+### Right now
 
----
+- Going deeper into Rust and low-level systems thinking
+- High-performance backend architecture
+- Interactive 3D and creative coding
+- Web applications that scale
 
-## ⚙️ Tech Stack
+### How I build
 
-![Rust](https://img.shields.io/badge/Rust-black?logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+**Clean architecture** · **performance-aware design** · **developer experience** ·
+**maintainability over quick hacks** · **security from the start**
 
----
+### Let's build something
 
-## 📈 GitHub Stats
+If you're working on systems tools, developer utilities, web apps with depth, or 3D and
+creative-coding experiments, I'm happy to collaborate. Reach me at
+[mensahp5888@gmail.com](mailto:mensahp5888@gmail.com).
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MensahPrince&show_icons=true&theme=tokyonight)
+<br>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MensahPrince&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=MensahPrince&theme=tokyonight)
-
----
-
-## 🧠 Philosophy
-
-I like building systems that feel simple on the surface, but are layered with depth underneath.
-
-I care about:
-- Clean architecture
-- Performance-aware design
-- Developer experience
-- Long-term maintainability over quick hacks
-- Security
-
----
-
-## 💡 Fun Fact
-
-Some of the most stable systems are built on top of layers of controlled chaos.
-And Chaos is beautiful, Orderliness is scary.
-
----
-
-## 🤝 Let’s Build Something
-
-If you're working on:
-- Systems tools  
-- Developer utilities  
-- Web apps with depth  
-- 3D / creative coding experiments  
-
-I’m down to collaborate.
-
----
-
-> “Build things that feel like they shouldn’t run… but do.”
+<p align="center"><sub><i>Some of the most stable systems are built on layers of controlled chaos.<br>
+Chaos is beautiful. Orderliness is scary.</i></sub></p>
