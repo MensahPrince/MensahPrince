@@ -28,10 +28,10 @@ SUBLINE = "systems · services · the interfaces on top"
 
 # (name, role, tools, where it shows up)
 LAYERS = [
-    ("SURFACE", "interfaces", "React · Next.js · Django · PyQt5", "Stuffus store · HMS on HL7 FHIR"),
-    ("SERVICES", "backends", "Go · REST · gRPC · auth", "fileserver · miniauth · UrlShort"),
+    ("SURFACE", "interfaces", "React · Next.js", "Stuffus store"),
+    ("SERVICES", "backends", "Go · Rust · REST · gRPC · auth", "fileserver · miniauth · UrlShort"),
     ("SYSTEMS", "tools", "Rust · CLIs · version control", "FileSearch · GMV · Harbor · Saltr"),
-    ("CORE", "metal &amp; pixels", "Rust · C++ · OS · vision · 3D", "Velora_OS · Unwrap"),
+    ("CORE", "metal", "Rust · OS development", "Velora_OS"),
 ]
 
 

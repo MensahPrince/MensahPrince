@@ -13,13 +13,13 @@
 
 I'm a developer who works from the interface down to the metal. I like building systems that
 feel simple to use and hold their depth underneath. Lately that means **Rust** for systems
-work, **Go** for services, and the web and 3D on top.
+work, **Go** and **Rust** for services, and **React** on top.
 
 ### Cross-section
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/strata-dark.svg">
-  <img alt="My stack as layers. Surface (interfaces): React, Next.js, Django, PyQt5. Services (backends): Go, REST, gRPC, auth. Systems (tools): Rust, CLIs, version control. Core (metal and pixels): Rust, C++, OS, vision, 3D." src="assets/strata-light.svg" width="100%">
+  <img alt="My stack as layers. Surface (interfaces): React, Next.js. Services (backends): Go, Rust, REST, gRPC, auth. Systems (tools): Rust, CLIs, version control. Core (metal): Rust, OS development." src="assets/strata-light.svg" width="100%">
 </picture>
 
 ### Selected work
@@ -32,13 +32,11 @@ work, **Go** for services, and the web and 3D on top.
 | ⚓ | [**Harbor**](https://github.com/MensahPrince/Harbor) | Manage your system's ports in one place | Rust |
 | 📦 | [**fileserver**](https://github.com/MensahPrince/fileserver) | A file server with both REST and gRPC APIs | Go |
 | 🔐 | [**miniauth**](https://github.com/MensahPrince/miniauth) | A small authentication package, under active development | Go |
-| 📐 | [**Unwrap**](https://github.com/MensahPrince/Unwrap) | Image homography: warp a photo onto a new plane | Rust |
 
 ### Right now
 
 - Going deeper into Rust and low-level systems thinking
 - High-performance backend architecture
-- Interactive 3D and creative coding
 - Web applications that scale
 
 ### How I build
@@ -48,8 +46,7 @@ work, **Go** for services, and the web and 3D on top.
 
 ### Let's build something
 
-If you're working on systems tools, developer utilities, web apps with depth, or 3D and
-creative-coding experiments, I'm happy to collaborate. Reach me at
+If you're working on systems tools, developer utilities, or web apps with depth, I'm happy to collaborate. Reach me at
 [mensahp5888@gmail.com](mailto:mensahp5888@gmail.com).
 
 <br>
